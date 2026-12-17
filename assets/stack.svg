@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="182" viewBox="0 0 900 182" role="img" aria-label="Technology stack">
+<rect x="1" y="1" width="898" height="180" rx="12" fill="#0d1824" stroke="#304555"/>
+<g font-family="monospace" font-size="14" fill="#d6e4ee"><g fill="#62e6ac" font-size="11" font-weight="bold"><text x="24" y="31">BACKEND</text><text x="245" y="31">FRONTEND</text><text x="460" y="31">DATA</text><text x="675" y="31">DEVOPS</text></g>
+<path d="M225 20V162 M440 20V162 M655 20V162" stroke="#26394b"/>
+<text x="24" y="59">TypeScript</text><text x="24" y="81">Node.js</text><text x="24" y="103">NestJS</text><text x="24" y="125">Prisma</text><text x="245" y="59">React</text><text x="245" y="81">Vite</text><text x="245" y="103">Tailwind CSS</text><text x="460" y="59">PostgreSQL</text><text x="460" y="81">MySQL</text><text x="675" y="59">Linux · Docker</text><text x="675" y="81">GitHub Actions</text><text x="675" y="103">Nginx · PM2</text><text x="675" y="125">SSH</text></g>
+</svg>
